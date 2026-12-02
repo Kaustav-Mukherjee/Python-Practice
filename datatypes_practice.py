@@ -373,8 +373,7 @@ for var in [name, age, course, maths, physics, programming, attendance, passed]:
 
 
 
-
-
-
-
+thislist = ["apple", "banana", "cherry"]
+for i in range(len(thislist)):
+  print(thislist[i])
 
